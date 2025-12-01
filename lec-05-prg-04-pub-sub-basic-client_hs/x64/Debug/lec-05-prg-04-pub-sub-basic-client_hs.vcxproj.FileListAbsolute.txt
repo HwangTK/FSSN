@@ -1,0 +1,1 @@
+C:\Users\User\Desktop\baekjoon\DS\lec-05-prg-04-pub-sub-basic-client_hs\lec-05-prg-04-pub-sub-basic-client_hs\x64\Debug\lec-05-prg-04-pub-sub-basic-client_hs.vcxproj.CopyComplete
